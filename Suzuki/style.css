@@ -1,0 +1,28 @@
+body
+{
+    padding-top: 56px;
+    background-color: #eeeded;
+}
+.navbar
+{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+}
+.carousel img
+{
+    height: 450px;
+    object-fit: cover;
+}
+.card-img-top {
+  height: 200px;
+  object-fit: contain;
+  background-color: white;
+}
+.about-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+}
